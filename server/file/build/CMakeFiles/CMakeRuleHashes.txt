@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+83354042257dca1aa76e244324adc693 base.pb.cc
+1fcf71ca751435a48c12f3020a34be62 file.pb.cc
