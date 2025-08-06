@@ -1,0 +1,3 @@
+/home/xuena/workfile/MyMuduo/version2.0/build/CMakeFiles/MyMuduo.dir
+/home/xuena/workfile/MyMuduo/version2.0/build/CMakeFiles/edit_cache.dir
+/home/xuena/workfile/MyMuduo/version2.0/build/CMakeFiles/rebuild_cache.dir

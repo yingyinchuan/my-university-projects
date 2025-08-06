@@ -1,0 +1,4 @@
+/home/xuena/workfile/MyMuduo/version2.0/test/build/CMakeFiles/tcp_cli.dir
+/home/xuena/workfile/MyMuduo/version2.0/test/build/CMakeFiles/tcp_srv.dir
+/home/xuena/workfile/MyMuduo/version2.0/test/build/CMakeFiles/edit_cache.dir
+/home/xuena/workfile/MyMuduo/version2.0/test/build/CMakeFiles/rebuild_cache.dir
